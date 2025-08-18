@@ -1,5 +1,6 @@
 > 
 
+## 순수 웹소켓 실습
 
 <details>
 <summary>자동 스크롤 구현 정리</summary>
