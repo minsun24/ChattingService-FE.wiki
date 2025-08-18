@@ -1,13 +1,11 @@
 > 
 
 
-1. 라우터 설정
-```
-```
 
+###  자동 스크롤
 
-++ 자동 스크롤
-00. 스크롤 대상 DOM 을 ref 로 잡기
+#### 00. 스크롤 대상 DOM 을 ref 로 잡기
+
 ```
 <div class="chat-box" ref="chatBoxRef">…</div>
 ```
@@ -26,7 +24,7 @@ const scrollToBottom = async () => {
 }
 ```
 
-02. 스크롤 호출 타이밍
+#### 02. 스크롤 호출 타이밍
 - 메시지를 받을 때 : onmessage에서 messages.value.push(data)한 직후 scrollBottom() 을 호출
 - 메시지를 보낼 때: 서버가 에코해주지 않으면, 보낸 즉시 message.value.push(msg) 하고, scrollToBottom() 호출
 ```
@@ -47,7 +45,7 @@ const sendMessage = () => {
 }
 ```
 
-03. css
+#### 03. css
 - 컨테이너가 실제로 스크롤이 생기도록 고정 높이와 오버플로우가 있어야 한다.
 ```
 .chat-box {
@@ -61,7 +59,7 @@ const sendMessage = () => {
 }
 ```
 
-04. watch
+#### 04. watch
 - watch 로 메시지 배열이 변할 때마다 자동 스크롤 
 ```
 watch(messages, () => {
