@@ -1,6 +1,8 @@
 > 
 
 
+<details>
+<summary>자동 스크롤 구현 정리</summary>
 
 ###  자동 스크롤
 
@@ -66,5 +68,5 @@ watch(messages, () => {
   scrollToBottom()
 })
 ```
-
+</details>
 
